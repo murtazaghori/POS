@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SwiftPOS — Smart Point of Sale System</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --text: #0f172a;
+      --muted: #475569;
+      --brand: #2563eb;
+      --brand-2: #4f46e5;
+      --shadow: 0 10px 30px rgba(2, 6, 23, .12);
+      --radius: 16px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      overflow-x: hidden;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto;
+      color: var(--text);
+      line-height: 1.5;
+      background: #fff;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1152px;
+      margin-inline: auto;
+      padding: 0 20px;
+    }
+
+    /* NAVBAR */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #fff;
+      border-bottom: 1px solid #eef2f7;
+    }
+
+    .nav-inner {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.25rem;
+    }
+
+    .menu {
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    /* HERO */
+    .hero {
+      padding: 60px 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 1.6rem + 2vw, 3rem);
+      margin: 0 0 12px;
+    }
+
+    .lead {
+      color: var(--muted);
+      max-width: 46ch;
+    }
+
+    /* SECTIONS */
+    .section {
+      padding: 70px 0;
+    }
+
+    .section h2 {
+      font-size: 2rem;
+      margin: 0 0 10px;
+    }
+
+    .sub {
+      color: var(--muted);
+      margin: 0 0 24px;
+    }
+
+    /* FEATURES */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+    }
+
+    .feature {
+      background: #fff;
+      border: 1px solid #eef2f7;
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    /* DEVICES */
+    .devices {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .device {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    /* PRICING */
+    .pricing {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+
+    .price {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--bg);
+      color: #cbd5e1;
+      padding: 36px 0;
+      margin-top: 60px;
+    }
+
+    .foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width: 768px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero-grid img {
+        margin: 0 auto;
+      }
+
+      .menu {
+        width: 100%;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        margin-top: 10px;
+      }
+
+      .nav-inner {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="brand">SwiftPOS</div>
+      <div class="menu">
+        <a href="#features">Features</a>
+        <a href="#devices">Devices</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section>
+    <img src="banner pos.png" alt="SwiftPOS Banner">
+  </section>
+
+  <header class="hero container">
+    <div class="hero-grid">
+      <div>
+        <h1>Smart Point of Sale for Modern Businesses</h1>
+        <p class="lead">SwiftPOS helps retail stores, restaurants, and cafés manage sales, track inventory, and grow revenue with ease. Simple, powerful, and cloud-ready.</p>
+      </div>
+      <div>
+        <img src="IMG-20250903-WA0028-removebg-preview.png" alt="POS Dashboard" style="border-radius:16px;box-shadow:var(--shadow)">
+      </div>
+    </div>
+  </header>
+
+  <!-- FEATURES -->
+  <section id="features" class="section">
+    <div class="container">
+      <h2>Everything You Need in One POS</h2>
+      <p class="sub">From sales to reports — SwiftPOS covers all aspects of your business operations.</p>
+      <div class="features">
+        <article class="feature">
+          <h3>Fast Billing</h3>
+          <p>Quick checkout with receipts, discounts, and multiple payment methods.</p>
+        </article>
+        <article class="feature">
+          <h3>Inventory Control</h3>
+          <p>Track stock in real-time, set low-stock alerts, and manage suppliers easily.</p>
+        </article>
+        <article class="feature">
+          <h3>Analytics & Reports</h3>
+          <p>Get daily sales reports, product insights, and business growth metrics.</p>
+        </article>
+        <article class="feature">
+          <h3>Multi-Device Access</h3>
+          <p>Run your POS on tablets, PCs, and mobile devices — anywhere, anytime.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEVICES -->
+  <section id="devices" class="section" style="background:#f9fafb">
+    <div class="container">
+      <h2>Our POS Devices</h2>
+      <p class="sub">Choose from a range of powerful POS hardware tailored for your business.</p>
+      <div class="devices">
+        <div class="device">
+          <img src="touchscreen.avif" alt="Touchscreen POS">
+          <h3>Touchscreen POS</h3>
+          <p>Fast and reliable billing with intuitive touchscreen interface.</p>
+        </div>
+        <div class="device">
+          <img src="portable.jpg" alt="Portable POS">
+          <h3>Portable POS</h3>
+          <p>Lightweight device for cafés and small retail counters.</p>
+        </div>
+        <div class="device">
+          <img src="allinone.jpg" alt="All-in-One POS">
+          <h3>All-in-One System</h3>
+          <p>Integrated system with printer and scanner for smooth operations.</p>
+        </div>
+        <div class="device">
+          <img src="card.jpg" alt="Cloud POS Terminal">
+          <h3>Cloud POS Terminal</h3>
+          <p>Seamless sync with your cloud dashboard for real-time insights.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="section">
+    <div class="container">
+      <h2>Simple & Transparent Pricing</h2>
+      <p class="sub">Plans designed to fit businesses of every size.</p>
+      <div class="pricing">
+        <div class="price">
+          <h3>Basic</h3>
+          <p><b>$19/mo</b></p>
+          <p>✔ Single counter</p>
+          <p>✔ Core billing features</p>
+          <p>✔ Email support</p>
+        </div>
+        <div class="price" style="border:2px solid var(--brand)">
+          <h3>Standard</h3>
+          <p><b>$49/mo</b></p>
+          <p>✔ Multi-device support</p>
+          <p>✔ Inventory & reports</p>
+          <p>✔ Priority support</p>
+        </div>
+        <div class="price">
+          <h3>Enterprise</h3>
+          <p><b>$99/mo</b></p>
+          <p>✔ Advanced integrations</p>
+          <p>✔ Unlimited counters</p>
+          <p>✔ Dedicated manager</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="container" style="max-width:800px">
+      <h2>Frequently Asked Questions</h2>
+      <details open>
+        <summary>Does SwiftPOS work offline?</summary>
+        <p>Yes, you can continue billing offline and data will sync automatically once you reconnect to the internet.</p>
+      </details>
+      <details>
+        <summary>Can I use SwiftPOS on multiple devices?</summary>
+        <p>Yes, our Standard and Enterprise plans support tablets, PCs, and mobile devices simultaneously.</p>
+      </details>
+      <details>
+        <summary>Do you provide training & support?</summary>
+        <p>Absolutely. We offer training sessions and 24/7 customer support for all paid plans.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container foot">
+      <div>SwiftPOS © 2025 • Smart POS Solutions</div>
+      <div>Contact • Terms • Privacy</div>
+    </div>
+  </footer>
+
+</body>
+</html>
